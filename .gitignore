@@ -1,0 +1,5 @@
+*.msh
+*.geo
+*.csv
+*.xlsx
+__pycache__/
